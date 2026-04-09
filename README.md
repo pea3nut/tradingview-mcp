@@ -52,6 +52,17 @@ https://github-production-user-asset-6210df.s3.amazonaws.com/67838093/478689497-
 
 ## 🚀 Quick Start (5 Minutes)
 
+### Cross-host install via agent-add
+
+Install to any supported AI host (Claude Code, Cursor, Claude Desktop, Windsurf, and [15+ more](https://github.com/pea3nut/agent-get)) with one command:
+
+```bash
+npx -y agent-add --mcp '{"tradingview":{"command":"uvx","args":["--from","tradingview-mcp-server","tradingview-mcp"]}}'
+```
+
+> Requires [Node.js](https://nodejs.org/) 18+ and [uv](https://docs.astral.sh/uv/getting-started/installation/). `agent-add` auto-detects your AI host and writes the config to the correct location.
+
+
 ### Install via pip
 ```bash
 pip install tradingview-mcp-server
